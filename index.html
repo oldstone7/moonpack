@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Moonpack offers quality packing solutions for your business needs.">
+    <title>Moonpack - Your place for packing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+            <img src="assets/logo.svg" alt="Moonpack logo">
+            </div>
+
+            <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="catalogue.pdf" download>Download Catalogue</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="search-wrapper">
+            <button id="searchBtn" aria-label="Search">
+                <img src="assets/search.svg" alt="Search">
+            </button>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            />
+            </li>
+            </ul>
+            <!-- Mobile actions: visible only on small screens -->
+            <div class="nav-actions">
+                <button id="searchBtnMobile" aria-label="Search Mobile">
+                    <img src="assets/search.svg" alt="Search">
+                </button>
+                <button id="menuBtn" aria-label="Menu">
+                    <img src="assets/mobile/menu.svg" alt="Menu">
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile-only search input row (appears below navbar when active) -->
+        <div class="mobile-search-row">
+            <input type="text" id="searchInputMobile" placeholder="Search products...">
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+        <div class="hero-content">
+            <h1>
+            Packaging Solutions Built for Every Business
+            </h1>
+
+            <p>
+            From industrial materials to premium custom boxes – delivered fast,
+            with guaranteed quality.
+            </p>
+
+            <a href="#products" class="btn btn-hero">
+                Shop Products
+            </a>
+        </div>
+        </section>
+        <!-- About Section -->
+        <section class="about">
+            <h2 class="section-title">
+                <span class="light-text">About</span>
+                <span class="bright-text">US</span>
+            </h2>
+            <div class="about-intro">
+                <img id="about-img" src="assets/about-img.jpg" alt="About image">
+                <div class="about-text">
+                <p class="primary-text">Proudly serving as a leading packing material supplier, we bring a decade of expertise
+                     to deliver top-notch packaging solutions globally. Our commitment to excellence, client-centric practices,
+                      and a vast product range make us a trusted choice for Clear Tape, Masking Tape, Cartons, and more.
+                </p>
+                <a href="#" class="btn btn-primary">Read More</a>
+                </div>
+            </div>
+            <div class="about-why">
+                <h2 class="section-title">
+                    <span class="light-text">Why Choose</span>
+                    <span class="bright-text">Moon Pack</span>
+                </h2>
+                <div class="about-features">
+                    <div class="feature">
+                        <img src="assets/flag.svg" alt="">
+                        <div class="feature-text">
+                            <h3>10+ Years of Expertise</h3>
+                            <p>A decade of hands-on experience in delivering high-quality packaging materials 
+                                to businesses across the UAE. Our team understands industry needs and provides
+                                 solutions that are reliable, durable, and cost-effective
+                            </p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <img src="assets/truck.svg" alt="">
+                        <div class="feature-text">
+                            <h3>Fast Delivery Across UAE</h3>
+                            <p>
+                                We maintain a well-organized warehouse and a dedicated logistics team to ensure 
+                                your orders reach you quickly. Whether it's a single box or bulk supply, you get 
+                                fast, hassle free delivery every time.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <img src="assets/package.svg" alt="">
+                        <div class="feature-text">
+                            <h3>Free Packaging Design Support</h3>
+                            <p>
+                                Need custom packaging? Our design support team helps you create the perfect box—size, 
+                                style, branding, and printing—at no additional cost. We make it simple to bring your 
+                                packaging ideas to life.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!-- Products Section -->
+        <section id="products">
+            <h2 class="section-title">
+                <span class="light-text">Our</span>
+                <span class="bright-text">Products</span>
+            </h2>
+            <div class="product-items">
+                <div class="product-item"><img src="assets/products/MPT.jpg" alt="MPT">
+                    <div class="product-title">
+                        <p>Printed Tape</p>
+                        <img src="assets/arrow_right.svg" alt="">
+                    </div>
+                </div>
+                <div class="product-item"><img src="assets/products/Bubble-Roll.jpg" alt="bubble Roll">
+                    <div class="product-title">
+                        <p>Bubble Roll</p>
+                        <img src="assets/arrow_right.svg" alt="">
+                    </div>
+                </div>
+                <div class="product-item"><img src="assets/products/PP-Sack.jpg" alt="PP Sack">
+                    <div class="product-title">
+                        <p>Cargo Packing</p>
+                        <img src="assets/arrow_right.svg" alt="">
+                    </div>
+                </div>
+                <div class="product-item"><img src="assets/products/Pilot-Marker.jpg" alt="Pilot Marker">
+                    <div class="product-title">
+                        <p>Marker</p>
+                        <img src="assets/arrow_right.svg" alt="">
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn btn-primary">View All Products</a>
+        </section>
+        <!-- Our Work Section-->
+        <section id="our-work">
+            <div class="our-work-info">
+                <div class="our-work-details">
+                    <div class="our-work-text">
+                        <h2 class="section-title">
+                            <span class="light-text">Our</span>
+                            <span class="bright-text">Work</span>
+                        </h2>
+                        <p class="primary-text">
+                            As a dedicated packing material supplier, I ensure seamless operations and swift deliveries. 
+                            With a focus on client satisfaction, I leverage my extensive product knowledge and a global network to 
+                            meet diverse packaging needs. Trust in our experience and commitment for efficient and reliable solutions.
+                        </p>
+                    </div>
+                    <a href="#" class="btn btn-primary">Read More</a> 
+                </div>
+                <div class="our-work-gallery">
+                    <img class="img-front" src="assets/our-work-img1.png">
+                    <img class="img-back" src="assets/our-work-img2.png">
+                </div>
+            </div>
+            
+        </section>
+        <div class="our-work-stats">
+                <div class="stats">
+                    <div class="stat">
+                        <img src="assets/phone.png" alt="">
+                        <h3>900+</h3>
+                        <p>No of Enquiries</p>
+                    </div>
+                    <div class="stat">
+                        <img src="assets/users-round.png" alt="">
+                        <h3>539</h3>
+                        <p>Satisfied Clients</p>
+                    </div>
+                    <div class="stat">
+                        <img src="assets/truck.png" alt="">
+                        <h3>794</h3>
+                        <p>Delivered Products</p>
+                    </div>
+                </div>
+            </div>
+        <!-- Custom Packaging Section-->
+        <section id="custom-packaging">
+                <h2 class="section-title">
+                    <span class="light-text">Custom</span>
+                    <span class="bright-text">Packaging</span>
+                </h2>
+                <div class="custom-packaging-content">
+                    <div class="custom-packaging-card card-1">
+                        <h3>Custom Carton Boxes</h3>
+                        <p>
+                            Give your products the protection they deserve with fully customizable carton boxes. 
+                            Choose your size, style, and strength, and add your branding for a professional finish. 
+                            Durable, eco-friendly, and designed to match your exact requirements—perfect for shipping, 
+                            storage or retail packaging.
+                        </p>
+                    </div>
+                    <div class="custom-packaging-card card-2">
+                        <h3>Custom Printed Tapes</h3>
+                        <p>
+                            Turn every shipment into a brand moment with custom printed tapes. Add your logo, brand colors 
+                            or message for secure packaging that stands out. Strong adhesion, crisp printing, and excellent 
+                            visibility make these tapes ideal for boosting brand recognition while keeping every box sealed safely.
+                        </p>
+                    </div>
+                </div>
+        </section>
+        <div class="packaging-quote">
+            <h3>Need bulk quantities or custom dimensions? Our team is here to help</h3>
+            <a href="#" class="btn btn-primary">Quick Quote Form</a>
+        </div>
+    </main>
+    <!-- Footer Section -->
+    <footer>
+        <nav class="footer-nav">
+            <img class="footer-logo" src="assets/logo.svg" alt="Moonpack logo">
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="#">Download Catalogue</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="footer-divider"></div>
+        <div class="footer-contact">
+            <div class="contact-item">
+                <h3>Opening Hours</h3>
+                <div class="contact-info">
+                    <p> Weekdays: <span class="light-gray-text"> Monday - Saturday: 09:00 - 18:30 </span></p>
+                    <p> Sunday: <span class="light-gray-text"> 09:00 - 18:30 (No Delivery) </span></p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <h3>Address</h3>
+                <div class="contact-info">
+                <p>Shop No:20, Ayal Nasir, Deira, Dubai,</p>
+                <p>U.A.E</p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <h3>Contact</h3>
+                <div class="contact-info">
+                    <div class="contact-info-wrapper">
+                        <img src="assets/mail.svg" alt="Mail Icon"><p>info@moonpack.com</p>
+                    </div>
+                    <div class="contact-info-wrapper">
+                        <img src="assets/telephone.svg" alt="Phone Icon"><p>+971 55 7419 073 / +971 50 3268 336</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <p>Copyright &copy; 2026 All Rights Reserved</p>
+            <div class="social-links">
+                <a href="#"><img src="assets/socials/Facebook.svg" alt="Facebook"></a>
+                <a href="#"><img src="assets/socials/Instagram.svg" alt="Instagram"></a>
+                <a href="#"><img src="assets/socials/Twitter.svg" alt="Twitter"></a>
+                <a href="#"><img src="assets/socials/LinkedIn.svg" alt="LinkedIn"></a>
+            </div>
+        </div>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>

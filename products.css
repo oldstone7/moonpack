@@ -1,0 +1,113 @@
+.product-search-grid {
+  padding: 20px;
+}
+
+.search-container {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end; /* pushes to right */
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.product-search {
+  position: relative;
+  width: clamp(200px, 60vw, 320px);
+  max-width: 320px;
+  height: 44px;
+}
+
+.product-search input {
+  width: 100%;
+  padding: 10px 40px 10px 15px; /* RIGHT padding for icon */
+  border: 1px solid #fff;
+  background-color: white;
+  border-radius: 15px;
+  height: 100%;
+  font-family: 'Urbanist', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.search-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.product-grid {
+  padding: 30px 0;
+  display: grid;
+  grid-template-columns: 1fr; /* mobile default */
+  gap: 20px;
+  justify-items: center;
+}
+
+@media (min-width: 700px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 300px);
+    justify-content: center;
+  }
+}
+
+@media (min-width: 1000px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 300px);
+    justify-content: center;
+  }
+}
+
+@media (min-width: 1350px) {
+  .product-grid {
+    grid-template-columns: repeat(4, 300px);
+    justify-content: center;
+  }
+}
+
+.product-card {
+  background: #fff; /* or whatever your design */
+  border-radius: 12px;
+  overflow: hidden;
+  width: 300px;
+  height: 422px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 20px;
+  gap: 50px;
+}
+
+.card-image img {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+}
+
+.card-info {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  color: #000;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+@media (min-width: 768px) {
+  .product-search {
+    width: 220px;
+    max-width: 300px;
+
+  }
+}
+
+@media (min-width: 1400px) {
+  .product-search-grid {
+    padding: 30px 90px; /* desktop design */
+  }
+}
+

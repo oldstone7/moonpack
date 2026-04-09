@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Moonpack offers quality packing solutions for your business needs.">
+    <title>Moonpack - Your place for packing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="products.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+            <img src="assets/logo.svg" alt="Moonpack logo">
+            </div>
+
+            <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="catalogue.pdf" download>Download Catalogue</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="search-wrapper">
+            <button id="searchBtn" aria-label="Search">
+                <img src="assets/search.svg" alt="Search">
+            </button>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            />
+            </li>
+            </ul>
+            <!-- Mobile actions: visible only on small screens -->
+            <div class="nav-actions">
+                <button id="searchBtnMobile" aria-label="Search Mobile">
+                    <img src="assets/search.svg" alt="Search">
+                </button>
+                <button id="menuBtn" aria-label="Menu">
+                    <img src="assets/mobile/menu.svg" alt="Menu">
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile-only search input row (appears below navbar when active) -->
+        <div class="mobile-search-row">
+            <input type="text" id="searchInputMobile" placeholder="Search products...">
+        </div>
+    </header>
+    <main>
+        <section class="product-search-grid">
+            <h2 class="section-title">
+                <span class="light-text">Our</span>
+                <span class="bright-text">Products</span>
+            </h2>
+            <div class="search-container">
+                <div class="product-search">
+                    <input type="text" placeholder="Search products...">
+                    <span class="search-icon"><img src="assets/search.svg" alt="Search"></span>
+                </div>
+            </div>
+            <div class="product-grid">
+
+            </div>
+        </section>
+    </main>
+    <!-- Footer Section -->
+    <footer>
+        <nav class="footer-nav">
+            <img class="footer-logo" src="assets/logo.svg" alt="Moonpack logo">
+            <ul class="footer-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Download Catalogue</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="footer-divider"></div>
+        <div class="footer-contact">
+            <div class="contact-item">
+                <h3>Opening Hours</h3>
+                <div class="contact-info">
+                    <p> Weekdays: <span class="light-gray-text"> Monday - Saturday: 09:00 - 18:30 </span></p>
+                    <p> Sunday: <span class="light-gray-text"> 09:00 - 18:30 (No Delivery) </span></p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <h3>Address</h3>
+                <div class="contact-info">
+                <p>Shop No:20, Ayal Nasir, Deira, Dubai,</p>
+                <p>U.A.E</p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <h3>Contact</h3>
+                <div class="contact-info">
+                    <div class="contact-info-wrapper">
+                        <img src="assets/mail.svg" alt="Mail Icon"><p>info@moonpack.com</p>
+                    </div>
+                    <div class="contact-info-wrapper">
+                        <img src="assets/telephone.svg" alt="Phone Icon"><p>+971 55 7419 073 / +971 50 3268 336</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <p>Copyright &copy; 2026 All Rights Reserved</p>
+            <div class="social-links">
+                <a href="#"><img src="assets/socials/Facebook.svg" alt="Facebook"></a>
+                <a href="#"><img src="assets/socials/Instagram.svg" alt="Instagram"></a>
+                <a href="#"><img src="assets/socials/Twitter.svg" alt="Twitter"></a>
+                <a href="#"><img src="assets/socials/LinkedIn.svg" alt="LinkedIn"></a>
+            </div>
+        </div>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>
+
+    
